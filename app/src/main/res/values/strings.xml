@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GorilApp</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_pomodoro_acivity">PomodoroAcivity</string>
+    <string name="title_activity_password_manager" />
+    <string name="kitchen_timer" />
+</resources>
